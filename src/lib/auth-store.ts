@@ -19,8 +19,8 @@ type StoredUser = AuthUser & {
 };
 
 const dataDir = path.join(process.cwd(), "data");
-const usersFile = path.join(dataDir, "nexo-users.json");
-const sessionCookie = "nexo_session";
+const usersFile = path.join(dataDir, "nexa-users.json");
+const sessionCookie = "nexa_session";
 
 async function readUsers(): Promise<StoredUser[]> {
   try {

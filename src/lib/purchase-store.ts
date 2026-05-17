@@ -11,7 +11,7 @@ export type ServerPurchase = {
 };
 
 const dataDir = path.join(process.cwd(), "data");
-const purchasesFile = path.join(dataDir, "nexo-purchases.json");
+const purchasesFile = path.join(dataDir, "nexa-purchases.json");
 
 async function readPurchases(): Promise<ServerPurchase[]> {
   try {

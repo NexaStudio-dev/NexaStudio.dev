@@ -4,15 +4,15 @@ export default function CgvPage() {
   return (
     <LegalPage
       title="Conditions générales de vente"
-      intro="Ces conditions décrivent les bases commerciales applicables aux prestations NexoStudio proposées sur NEXASTUDIO.DEV."
+      intro="Ces conditions décrivent les bases commerciales applicables aux prestations NexaStudio proposées sur NEXASTUDIO.DEV."
       sections={[
         {
           heading: "Vendeur",
-          content: "Les prestations sont proposées par NexoStudio, studio de développement affilié à la société SauroraaSNC, numéro de société 1031.598.463."
+          content: "Les prestations sont proposées par NexaStudio, studio de développement affilié à la société SauroraaSNC, numéro de société 1031.598.463."
         },
         {
           heading: "Prestations",
-          content: "NexoStudio propose des créations numériques sur mesure: plugins Minecraft, serveurs complets, sysadmin, sites web, API, bots Discord et scripts FiveM."
+          content: "NexaStudio propose des créations numériques sur mesure: plugins Minecraft, serveurs complets, sysadmin, sites web, API, bots Discord et scripts FiveM."
         },
         {
           heading: "Devis",

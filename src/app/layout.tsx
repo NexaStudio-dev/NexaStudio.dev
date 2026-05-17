@@ -10,15 +10,15 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrai
 
 export const metadata: Metadata = {
   title: {
-    default: "NexoStudio - Plugins Minecraft, Web, API, Discord & FiveM",
-    template: "%s | NexoStudio"
+    default: "NexaStudio - Plugins Minecraft, Web, API, Discord & FiveM",
+    template: "%s | NexaStudio"
   },
   description:
-    "NexoStudio crée des plugins Minecraft, serveurs complets, infrastructures, sites web, API, bots Discord et scripts FiveM.",
+    "NexaStudio crée des plugins Minecraft, serveurs complets, infrastructures, sites web, API, bots Discord et scripts FiveM.",
   metadataBase: new URL("https://nexastudio.dev"),
-  applicationName: "NexoStudio",
+  applicationName: "NexaStudio",
   keywords: [
-    "NexoStudio",
+    "NexaStudio",
     "plugins Minecraft",
     "plugin Spigot",
     "développement Minecraft",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     "API custom",
     "site web sur mesure"
   ],
-  authors: [{ name: "NexoStudio" }],
-  creator: "NexoStudio",
-  publisher: "NexoStudio",
+  authors: [{ name: "NexaStudio" }],
+  creator: "NexaStudio",
+  publisher: "NexaStudio",
   alternates: {
     canonical: "/"
   },
@@ -50,16 +50,16 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "NexoStudio",
+    title: "NexaStudio",
     description: "Plugins Minecraft, serveurs complets, infrastructure, sites web, API, bots Discord et scripts FiveM.",
     url: "https://nexastudio.dev",
-    siteName: "NexoStudio",
+    siteName: "NexaStudio",
     locale: "fr_BE",
     type: "website"
   },
   twitter: {
     card: "summary_large_image",
-    title: "NexoStudio",
+    title: "NexaStudio",
     description: "Plugins Minecraft, web, API, Discord et FiveM sur mesure."
   }
 };

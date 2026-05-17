@@ -2,6 +2,8 @@ import Link from "next/link";
 import { LockKeyhole, ArrowRight } from "lucide-react";
 import { getManagedProjects } from "@/lib/content-store";
 
+export const dynamic = "force-dynamic";
+
 export default async function ProjetsPage() {
   const projects = await getManagedProjects();
 

@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "NexoStudio",
-    short_name: "NexoStudio",
+    name: "NexaStudio",
+    short_name: "NexaStudio",
     description: "Plugins Minecraft, web, API, Discord et FiveM sur mesure.",
     start_url: "/",
     display: "standalone",

@@ -13,7 +13,7 @@ type ContentStore = {
 };
 
 const dataDir = path.join(process.cwd(), "data");
-const dataFile = path.join(dataDir, "nexo-content.json");
+const dataFile = path.join(dataDir, "nexa-content.json");
 
 const defaultProjects: ManagedProject[] = privateProjects.map((project, index) => ({
   ...project,
@@ -30,8 +30,8 @@ async function readStore(): Promise<ContentStore> {
     const raw = await fs.readFile(dataFile, "utf8");
     const parsed = JSON.parse(raw) as Partial<ContentStore>;
     return {
-      plugins: parsed.plugins?.length ? parsed.plugins : defaults.plugins,
-      projects: parsed.projects?.length ? parsed.projects : defaults.projects
+      plugins: Array.isArray(parsed.plugins) ? parsed.plugins : defaults.plugins,
+      projects: Array.isArray(parsed.projects) ? parsed.projects : defaults.projects
     };
   } catch {
     return defaults;

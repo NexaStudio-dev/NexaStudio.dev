@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Download, Tag } from "lucide-react";
 import { getManagedPlugins } from "@/lib/content-store";
 
+export const dynamic = "force-dynamic";
+
 export default async function ShopPage() {
   const plugins = await getManagedPlugins();
 

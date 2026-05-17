@@ -9,7 +9,7 @@ type SetupState = {
 };
 
 const dataDir = path.join(process.cwd(), "data");
-const setupFile = path.join(dataDir, "nexo-setup.json");
+const setupFile = path.join(dataDir, "nexa-setup.json");
 
 export async function getSetupState(): Promise<SetupState> {
   try {

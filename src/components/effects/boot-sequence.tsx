@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { useInterfaceStore } from "@/store/interface-store";
 
 const bootLines = [
-  "NexoStudio",
+  "NexaStudio",
   "Minecraft - Web - API",
   "Project stack ready"
 ];

@@ -20,7 +20,7 @@ export default function CguPage() {
         },
         {
           heading: "Modification",
-          content: "NexoStudio peut modifier ces conditions à tout moment afin de les adapter aux services, obligations légales ou évolutions du site."
+          content: "NexaStudio peut modifier ces conditions à tout moment afin de les adapter aux services, obligations légales ou évolutions du site."
         }
       ]}
     />

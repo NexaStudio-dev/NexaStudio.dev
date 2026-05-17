@@ -52,8 +52,8 @@ export function QuoteForm() {
       createdAt: new Date().toLocaleString("fr-FR")
     };
 
-    const current = JSON.parse(window.localStorage.getItem("nexo-quotes") ?? "[]") as Quote[];
-    window.localStorage.setItem("nexo-quotes", JSON.stringify([quote, ...current]));
+    const current = JSON.parse(window.localStorage.getItem("nexa-quotes") ?? "[]") as Quote[];
+    window.localStorage.setItem("nexa-quotes", JSON.stringify([quote, ...current]));
     event.currentTarget.reset();
     setSent(true);
   };

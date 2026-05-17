@@ -117,7 +117,7 @@ export function UserDashboard({ mode = "user" }: { mode?: DashboardMode }) {
       const parsedUser = me.user;
       setUser(parsedUser);
 
-      const rawQuotes = window.localStorage.getItem("nexo-quotes");
+      const rawQuotes = window.localStorage.getItem("nexa-quotes");
       const storedQuotes = rawQuotes ? (JSON.parse(rawQuotes) as Quote[]) : [];
       const allQuotes = storedQuotes.length ? storedQuotes : seededQuotes;
       const canSeeAll = parsedUser?.role === "admin" || parsedUser?.role === "staff";
@@ -162,10 +162,10 @@ export function UserDashboard({ mode = "user" }: { mode?: DashboardMode }) {
   const updateQuoteStatus = (id: string, status: string) => {
     const next = quotes.map((quote) => (quote.id === id ? { ...quote, status } : quote));
     setQuotes(next);
-    const rawQuotes = window.localStorage.getItem("nexo-quotes");
+    const rawQuotes = window.localStorage.getItem("nexa-quotes");
     const storedQuotes = rawQuotes ? (JSON.parse(rawQuotes) as Quote[]) : seededQuotes;
     const mergedQuotes = storedQuotes.map((quote) => (quote.id === id ? { ...quote, status } : quote));
-    window.localStorage.setItem("nexo-quotes", JSON.stringify(mergedQuotes));
+    window.localStorage.setItem("nexa-quotes", JSON.stringify(mergedQuotes));
   };
 
   if (!user) {
@@ -247,7 +247,7 @@ export function UserDashboard({ mode = "user" }: { mode?: DashboardMode }) {
               <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
                 <div>
                   <p className="nexo-kicker">{role === "admin" ? "Administration" : role === "staff" ? "Espace staff" : "Espace client"}</p>
-                  <h1 className="mt-3 font-display text-4xl font-semibold md:text-6xl">Dashboard NexoStudio</h1>
+                  <h1 className="mt-3 font-display text-4xl font-semibold md:text-6xl">Dashboard NexaStudio</h1>
                   <p className="nexo-muted mt-3">Suivi des devis, projets, demandes et accès liés à NEXASTUDIO.DEV.</p>
                 </div>
                 <Link href="/devis" className="rounded-xl border border-cyan-200/35 bg-cyan-300/12 px-5 py-3 text-sm text-cyan-50">

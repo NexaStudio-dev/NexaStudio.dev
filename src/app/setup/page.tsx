@@ -65,7 +65,7 @@ export default function SetupPage() {
         <div className="glass-panel rounded-[1.4rem] p-6 md:p-10">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="nexo-kicker">NexoStudio setup wizard</p>
+              <p className="nexo-kicker">NexaStudio setup wizard</p>
               <h1 className="mt-4 font-display text-5xl font-semibold md:text-7xl">Installation initiale</h1>
               <p className="nexo-muted mt-5 max-w-2xl leading-8">
                 Configure le domaine, génère le premier compte administrateur et verrouille l’assistant après installation.

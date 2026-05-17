@@ -6,7 +6,7 @@ export function SiteFooter() {
     <footer className="border-t border-white/10 px-4 py-12">
       <div className="nexo-container grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
         <div>
-          <p className="nexo-kicker">NexoStudio</p>
+          <p className="nexo-kicker">NexaStudio</p>
           <p className="mt-3 max-w-xl text-sm leading-7 text-white/58">
             Plugins Minecraft, serveurs complets, infrastructure, sites web, API, bots Discord et scripts FiveM sur mesure.
           </p>

@@ -10,7 +10,7 @@ export function LegalPage({
   return (
     <main className="section-shell">
       <div className="nexo-container max-w-4xl">
-        <p className="nexo-kicker">NexoStudio / nexastudio.dev</p>
+        <p className="nexo-kicker">NexaStudio / nexastudio.dev</p>
         <h1 className="mt-5 font-display text-5xl font-semibold md:text-7xl">{title}</h1>
         <p className="nexo-muted mt-6 leading-8">{intro}</p>
         <div className="mt-10 grid gap-5">

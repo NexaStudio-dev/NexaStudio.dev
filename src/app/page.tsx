@@ -16,7 +16,7 @@ export default function Home() {
               Des solutions propres <span className="text-gradient">pour projets sérieux.</span>
             </h1>
             <p className="nexo-muted mt-7 max-w-2xl text-lg leading-8">
-              NexoStudio crée des plugins Minecraft, serveurs complets, infrastructures, sites web, API, bots Discord et scripts FiveM sur mesure.
+              NexaStudio crée des plugins Minecraft, serveurs complets, infrastructures, sites web, API, bots Discord et scripts FiveM sur mesure.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link href="/services" className="rounded-xl border border-cyan-200/45 bg-cyan-300/14 px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-cyan-50">
@@ -30,7 +30,7 @@ export default function Home() {
 
           <div className="glass-panel rounded-[1.4rem] p-5">
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-white/48">NexoStudio</p>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-white/48">NexaStudio</p>
               <span className="rounded-lg bg-cyan-300/10 px-3 py-1 font-mono text-xs text-cyan-100">Online</span>
             </div>
             <div className="mt-4 grid gap-4">

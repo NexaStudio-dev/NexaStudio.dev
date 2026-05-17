@@ -42,7 +42,7 @@ export function SiteHeader() {
           <span className="grid h-10 w-10 place-items-center rounded-xl border border-cyan-200/25 bg-cyan-300/10 font-display text-lg font-bold text-cyan-100">
             N
           </span>
-          <span className="font-display text-base font-semibold">NexoStudio</span>
+          <span className="font-display text-base font-semibold">NexaStudio</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
