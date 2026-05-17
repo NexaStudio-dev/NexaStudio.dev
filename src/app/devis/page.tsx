@@ -1,4 +1,17 @@
+import type { Metadata } from "next";
 import { QuoteForm } from "@/components/forms/quote-form";
+
+export const metadata: Metadata = {
+  title: "Devis — Plugin Minecraft, Bot Discord, FiveM ou Site Web",
+  description:
+    "Décris ton projet et reçois un devis détaillé : plugin Minecraft sur mesure, serveur complet, API, bot Discord, script FiveM ou site web. Réponse rapide, prix transparent, périmètre clair.",
+  alternates: { canonical: "/devis" },
+  openGraph: {
+    title: "Demander un devis — NexaStudio",
+    description: "Devis gratuit pour plugin Minecraft, bot Discord, script FiveM ou site web sur mesure.",
+    url: "https://nexastudio.dev/devis"
+  }
+};
 
 export default function DevisPage() {
   return (

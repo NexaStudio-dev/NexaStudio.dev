@@ -1,8 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Download, Tag } from "lucide-react";
 import { getManagedPlugins } from "@/lib/content-store";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Shop — Plugins Minecraft Premium & Gratuits",
+  description:
+    "Achète ou télécharge les plugins Minecraft NexaStudio : premium et gratuits, compatibles Paper/Spigot 1.20–1.21.4, changelog détaillé et mises à jour incluses.",
+  alternates: { canonical: "/shop" },
+  openGraph: {
+    title: "Shop Plugins Minecraft — NexaStudio",
+    description: "Plugins Minecraft premium et gratuits, Paper/Spigot 1.20–1.21.4, changelog et support.",
+    url: "https://nexastudio.dev/shop"
+  }
+};
 
 export default async function ShopPage() {
   const plugins = await getManagedPlugins();

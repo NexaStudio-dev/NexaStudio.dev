@@ -1,8 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { LockKeyhole, ArrowRight } from "lucide-react";
 import { getManagedProjects } from "@/lib/content-store";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Projets — Réalisations Minecraft, Web, Discord & FiveM",
+  description:
+    "Réalisations NexaStudio : serveurs Minecraft complets, dashboards staff, bots Discord et scripts FiveM livrés pour des clients privés. Anonymisé, propre, documenté.",
+  alternates: { canonical: "/projets" },
+  openGraph: {
+    title: "Projets réalisés — NexaStudio",
+    description: "Réalisations Minecraft, web, Discord et FiveM pour clients privés.",
+    url: "https://nexastudio.dev/projets"
+  }
+};
 
 export default async function ProjetsPage() {
   const projects = await getManagedProjects();

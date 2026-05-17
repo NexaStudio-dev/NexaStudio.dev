@@ -1,5 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { services } from "@/lib/site-data";
+
+export const metadata: Metadata = {
+  title: "Services — Développement Minecraft, Web, API, Discord & FiveM",
+  description:
+    "Plugins Minecraft sur mesure (Spigot/Paper), serveurs complets, API custom, bots Discord Node.js et scripts FiveM. Chaque service livré proprement avec devis gratuit et délai précis.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Services développement — NexaStudio",
+    description: "Plugins Minecraft, serveurs complets, API, bots Discord et scripts FiveM sur mesure.",
+    url: "https://nexastudio.dev/services"
+  }
+};
 
 export default function ServicesPage() {
   return (
